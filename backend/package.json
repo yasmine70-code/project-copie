@@ -1,11 +1,11 @@
 {
   "name": "rssi-surveillance-backend",
   "version": "1.0.0",
-  "description": "Backend pour système de supervision RSSI avec WebSocket",
+  "description": "Backend pour syst\u00e8me de supervision RSSI avec WebSocket",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "nodemon server.js",
+    "start": "node init && node server.js",
+    "dev": "node init && nodemon server.js",
     "test": "jest"
   },
   "dependencies": {
